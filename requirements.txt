@@ -1,0 +1,7 @@
+streamlit==1.56.0
+SpeechRecognition
+PyAudio
+pyttsx3==2.99
+jiwer==4.0.0
+numpy
+faster-whisper==1.2.1
